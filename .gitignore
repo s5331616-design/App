@@ -1,0 +1,10 @@
+# Android build outputs
+/app/build/
+/build/
+/.gradle/
+*.apk
+
+# Node
+default
+node_modules/
+.env
