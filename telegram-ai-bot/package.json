@@ -1,0 +1,17 @@
+{
+  "name": "telegram-ai-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Telegram bot with AI replies, isolated from the Android app project.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/bot.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "grammy": "^1.37.0",
+    "openai": "^5.12.2"
+  }
+}
